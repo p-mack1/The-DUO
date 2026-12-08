@@ -4,9 +4,10 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #eef2f4;
-    color: #243746;
+    background: linear-gradient(135deg, #0b1f3a, #123f70, #176b9b);
+    color: #eaf4ff;
     padding: 20px;
+    min-height: 100vh;
 }
 
 h1 {
@@ -22,12 +23,27 @@ h1 {
 }
 
 .card {
-    background: white;
+    background: linear-gradient(135deg, #153e75, #1d5b9e, #2878b5);
+    color: #f4f9ff;
     padding: 16px;
     border-radius: 10px;
-    border: 1px solid #b9c9d2;
+    border: 1px solid #78aee8;
 }
 
 .card h2 {
     font-size: 20px;
+}
+
+.card p {
+    font-weight: bold;
+}
+
+.available {
+    color: #17653a;
+    font-weight: bold;
+}
+
+.overdue {
+    color: #a12626;
+    font-weight: bold;
 }

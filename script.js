@@ -11,11 +11,20 @@ const objects = [
 const inventory = document.getElementById("inventory");
  
 for (let i = 0; i < objects.length; i++) {
+    let status = "Available";
+    let statusClass = "available";
+    if (objects[i].days > 30) {
+        status = "Overdue";
+        statusClass = "overdue";
+    }
+
+
     inventory.innerHTML += `
         <article class="card">
             <h2>${objects[i].name}</h2>
             <p>Found at: ${objects[i].location}</p>
             <p>Days: ${objects[i].days}</p>
+            <p class="${statusClass}">${status}</p>
         </article>
     `;
 }
